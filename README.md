@@ -1,3 +1,9 @@
+# wordtest
+
+Next.js (App Router) ile basit bir **çeviri fiyatı tahmin** aracı (TranslateCalc). Metin yapıştır, dil çifti seç, kelime sayısı ve tahmini ücreti gör.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
